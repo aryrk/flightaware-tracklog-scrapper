@@ -1,0 +1,18 @@
+{
+  "name": "flightaware-tracklog-scrapper",
+  "version": "1.0.0",
+  "description": "Scrape FlightAware tracklog tables and save to CSV",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "scrape": "node index.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "csv-stringify": "^6.2.0",
+    "yargs": "^17.7.2"
+  }
+}
